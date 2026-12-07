@@ -1,0 +1,12 @@
+{
+  "name": "tungalag-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tungalag AI portfolio site (static, Node-served for Railway)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

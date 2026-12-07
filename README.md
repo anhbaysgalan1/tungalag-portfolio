@@ -40,7 +40,7 @@ Content is static, but Railway's Nixpacks builder expects a runnable app, so
 `package.json` declares `npm start` → `node server.js`. No build step, no
 external packages.
 
-To deploy: push this repo to GitHub, then in Railway create a new project from
-that repo — Railway auto-detects the Node app and runs `npm start`. Connecting
-the repo to a Railway project/account is a CEO-side step (no Railway or GitHub
-org access from here).
+**Live preview:** https://tungalag-portfolio-production.up.railway.app
+
+Repo: https://github.com/anhbaysgalan1/tungalag-portfolio — pushes to `master`
+auto-deploy via Railway's GitHub integration (no manual deploy step needed).
